@@ -9,14 +9,12 @@ load_dotenv()
 chroma_path = os.getenv("path_save")
 path_pdf = os.getenv("pdf_path")
 
-
-
 def Load_pdf(path_pdf):
     loder = PyPDFLoader(path_pdf)
     return loder.load()
 
 document = Load_pdf(path_pdf)
-
+if (document) return 
 def Split_document(docs):
     spliter = RecursiveCharacterTextSplitter(
         chunk_size = 500,
