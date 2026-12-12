@@ -3,8 +3,7 @@ from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_chroma import Chroma
 import os 
-from dotenv import load_dotenv
-
+from dotenv import load_doten
 load_dotenv()
 chroma_path = os.getenv("path_save")
 path_pdf = os.getenv("pdf_path")
