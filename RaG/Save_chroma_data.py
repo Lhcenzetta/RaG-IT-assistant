@@ -22,7 +22,8 @@ def Split_document(docs):
     return spliter.split_documents(docs)
 
 chunks = Split_document(document)
-
+if (!chunks):
+    return ;
 def get_embedding_function():
     return HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 
