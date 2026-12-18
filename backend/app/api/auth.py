@@ -37,6 +37,8 @@ def decode_token(token):
 
 def verfiy_token(cre: HTTPAuthorizationCredentials = Depends(barear_chema)):
     token = cre.credentials
+    if !token :
+        return ;
     decode = decode_token(token)
     if decode is None:
         raise HTTPException(
@@ -44,7 +46,6 @@ def verfiy_token(cre: HTTPAuthorizationCredentials = Depends(barear_chema)):
             detail='this toke is invalide'
         )
     return decode
-        
 
 @router.post("/Signup")
 def home(user : shcema.CreateUser , db : Session = Depends(get_db)):
